@@ -12,6 +12,35 @@
     color: white;
 }
 
+.main2_card{
+    max-width: 1000px;
+    min-height: 220px;
+    margin: auto;
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+    gap: auto;
+    background-color: black;
+    display: flex;
+    color: white;
+}
+
+.main3_card{
+    max-width: 1000px;
+    min-height: 220px;
+    margin: auto;
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: auto;
+    background-color: black;
+    display: flex;
+    color: white;
+}
+
 .left_card{
     margin-top: 20px;
     margin-bottom: 20px;
@@ -31,3 +60,56 @@
     display: flex;
     gap: 20px;
 }
+
+.recomendation{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+
+    display: flex;
+    background-color: rgb(193, 100, 100);
+}
+
+
+.rewiev{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+
+    display: flex;
+    background-color: rgb(193, 100, 100);
+}
+
+.okno_rewiev {
+    width: 400px;
+    padding: 25px;
+    background-color: blanchedalmond;
+    border-radius: 12px;
+}
+
+.bg_rewiev {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.card_kategories{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(193, 100, 100);
+}
+
